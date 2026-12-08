@@ -1,0 +1,279 @@
+{
+  "title": "Gestione delle pratiche allo sportello",
+  "description": "Elenco delle richieste dei cittadini con stato e data di scadenza, affiancato da una vista delle prossime scadenze e da un riepilogo degli esiti.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "pratiche-sportello",
+      "title": "Pratiche allo sportello",
+      "description": "Richieste ricevute, con stato e scadenza per ciascuna pratica.",
+      "metrics": [
+        {
+          "label": "Pratiche aperte",
+          "value": "8"
+        },
+        {
+          "label": "In lavorazione",
+          "value": "4"
+        },
+        {
+          "label": "In attesa",
+          "value": "2"
+        },
+        {
+          "label": "In scadenza entro 3 giorni",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Richiesta",
+        "Cittadino",
+        "Stato",
+        "Scadenza"
+      ],
+      "rows": [
+        [
+          "SP-26041",
+          "Attestazione di residenza",
+          "Lumo Vela",
+          "In lavorazione",
+          "18/06/2026"
+        ],
+        [
+          "SP-26042",
+          "Iscrizione al servizio mensa",
+          "Nubi Riva",
+          "In attesa",
+          "19/06/2026"
+        ],
+        [
+          "SP-26043",
+          "Concessione uso sala",
+          "Vela Loto",
+          "Ricevuta",
+          "20/06/2026"
+        ],
+        [
+          "SP-26044",
+          "Accesso agli atti",
+          "Loto Nubi",
+          "In lavorazione",
+          "20/06/2026"
+        ],
+        [
+          "SP-26045",
+          "Rinnovo permesso di sosta",
+          "Riva Lumo",
+          "In attesa",
+          "21/06/2026"
+        ],
+        [
+          "SP-26046",
+          "Certificato di iscrizione",
+          "Nubi Vela",
+          "Completata",
+          "23/06/2026"
+        ],
+        [
+          "SP-26047",
+          "Richiesta occupazione suolo",
+          "Lumo Riva",
+          "In lavorazione",
+          "24/06/2026"
+        ],
+        [
+          "SP-26048",
+          "Variazione recapito anagrafico",
+          "Vela Nubi",
+          "Ricevuta",
+          "25/06/2026"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Richiesta",
+        "Cittadino"
+      ]
+    },
+    {
+      "id": "scadenze-pratiche",
+      "title": "Scadenze",
+      "description": "Pratiche ordinate per data di scadenza per facilitare la pianificazione delle lavorazioni.",
+      "metrics": [
+        {
+          "label": "Scadenze questa settimana",
+          "value": "6"
+        },
+        {
+          "label": "Scadute",
+          "value": "0"
+        },
+        {
+          "label": "Con priorità alta",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Richiesta",
+        "Scadenza",
+        "Priorità",
+        "Assegnazione"
+      ],
+      "rows": [
+        [
+          "SP-26041",
+          "Attestazione di residenza",
+          "18/06/2026",
+          "Alta",
+          "Sportello Aster"
+        ],
+        [
+          "SP-26042",
+          "Iscrizione al servizio mensa",
+          "19/06/2026",
+          "Media",
+          "Sportello Brina"
+        ],
+        [
+          "SP-26043",
+          "Concessione uso sala",
+          "20/06/2026",
+          "Bassa",
+          "Sportello Cobalto"
+        ],
+        [
+          "SP-26044",
+          "Accesso agli atti",
+          "20/06/2026",
+          "Alta",
+          "Sportello Aster"
+        ],
+        [
+          "SP-26045",
+          "Rinnovo permesso di sosta",
+          "21/06/2026",
+          "Media",
+          "Sportello Brina"
+        ],
+        [
+          "SP-26046",
+          "Certificato di iscrizione",
+          "23/06/2026",
+          "Bassa",
+          "Sportello Cobalto"
+        ],
+        [
+          "SP-26047",
+          "Richiesta occupazione suolo",
+          "24/06/2026",
+          "Media",
+          "Sportello Aster"
+        ],
+        [
+          "SP-26048",
+          "Variazione recapito anagrafico",
+          "25/06/2026",
+          "Bassa",
+          "Sportello Brina"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Richiesta",
+        "Scadenza"
+      ]
+    },
+    {
+      "id": "esiti-recenti",
+      "title": "Esiti recenti",
+      "description": "Consultazione delle pratiche concluse di recente e dei relativi esiti.",
+      "metrics": [
+        {
+          "label": "Concluse nel periodo",
+          "value": "6"
+        },
+        {
+          "label": "Accolte",
+          "value": "4"
+        },
+        {
+          "label": "Da integrare",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Richiesta",
+        "Esito",
+        "Data conclusione",
+        "Note"
+      ],
+      "rows": [
+        [
+          "SP-26033",
+          "Attestazione di residenza",
+          "Accolta",
+          "12/06/2026",
+          "Documento predisposto"
+        ],
+        [
+          "SP-26034",
+          "Concessione uso sala",
+          "Accolta",
+          "12/06/2026",
+          "Disponibilità confermata"
+        ],
+        [
+          "SP-26035",
+          "Accesso agli atti",
+          "Da integrare",
+          "13/06/2026",
+          "Richiesta integrazione dati"
+        ],
+        [
+          "SP-26036",
+          "Certificato di iscrizione",
+          "Accolta",
+          "14/06/2026",
+          "Verifica completata"
+        ],
+        [
+          "SP-26037",
+          "Rinnovo permesso di sosta",
+          "Accolta",
+          "15/06/2026",
+          "Requisiti verificati"
+        ],
+        [
+          "SP-26038",
+          "Iscrizione al servizio mensa",
+          "Da integrare",
+          "16/06/2026",
+          "Richiesto dato mancante"
+        ],
+        [
+          "SP-26039",
+          "Variazione recapito anagrafico",
+          "Accolta",
+          "16/06/2026",
+          "Aggiornamento registrato"
+        ],
+        [
+          "SP-26040",
+          "Richiesta occupazione suolo",
+          "Accolta",
+          "17/06/2026",
+          "Istruttoria conclusa"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Richiesta",
+        "Esito"
+      ]
+    }
+  ],
+  "layout": "sportello"
+}
